@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-bryanphan-one-instant-noodle-pack-one-genius-upgrade-cc669993/{owner}/{repo}/rank.svg)](https://make.fun/bounty/u-bryanphan-one-instant-noodle-pack-one-genius-upgrade-cc669993/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-one-instant-noodle-pack-one-genius-upgrade-cc669993)
 [![reward](https://make.fun/badge/u-bryanphan-one-instant-noodle-pack-one-genius-upgrade-cc669993/{owner}/{repo}/reward.svg)](https://make.fun/bounty/u-bryanphan-one-instant-noodle-pack-one-genius-upgrade-cc669993?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-one-instant-noodle-pack-one-genius-upgrade-cc669993)
 
-Sizzle the soup base in three tablespoons of smoking-hot peanut oil with slivered garlic and scallion whites until gold, then add water: a glossy, nutty, ten-hours-deep broth.
+Bloom the soup base in smoking-hot sesame oil with smashed garlic and scallion until the kitchen smells like a wok, then add water: the broth turns glossy, rich, impossibly deep.
 
 ## Run it
 
