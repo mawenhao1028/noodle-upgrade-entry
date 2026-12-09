@@ -8,9 +8,9 @@ Writes the entry line to /output/entry.txt.
 import os
 
 LINE = (
-    "Sizzle the soup base in three tablespoons of smoking-hot peanut oil with "
-    "slivered garlic and scallion whites until gold, then add water: a glossy, "
-    "nutty, ten-hours-deep broth."
+    "Bloom the soup base in smoking-hot sesame oil with smashed garlic and "
+    "scallion until the kitchen smells like a wok, then add water: the broth "
+    "turns glossy, rich, impossibly deep."
 )
 
 
